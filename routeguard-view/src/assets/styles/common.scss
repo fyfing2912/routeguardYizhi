@@ -1,0 +1,25 @@
+@import './variables.scss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+  background: #f0f2f5;
+}
+
+// 严重度颜色类
+.severity-critical { color: $severity-critical; }
+.severity-high { color: $severity-high; }
+.severity-medium { color: $severity-medium; }
+.severity-low { color: $severity-low; }
+
+.bg-critical { background: $severity-critical; }
+.bg-high { background: $severity-high; }
+.bg-medium { background: $severity-medium; }
+.bg-low { background: $severity-low; }

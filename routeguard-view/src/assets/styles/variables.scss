@@ -1,0 +1,35 @@
+// 全局样式变量
+$primary-color: #409eff;
+$success-color: #67c23a;
+$warning-color: #e6a23c;
+$danger-color: #f56c6c;
+$info-color: #909399;
+
+// 严重度颜色
+$severity-critical: #f56c6c;
+$severity-high: #e6a23c;
+$severity-medium: #409eff;
+$severity-low: #909399;
+
+// 通用样式
+.page-container {
+  background: #fff;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.page-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+// 严重度标签
+.severity-tag {
+  &.critical { color: $severity-critical; }
+  &.high { color: $severity-high; }
+  &.medium { color: $severity-medium; }
+  &.low { color: $severity-low; }
+}

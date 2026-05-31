@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(node -e \"const icons = require\\('/Users/fuyingfei/Documents/work_projects/routeguardYizhi/routeguard-view/node_modules/@element-plus/icons-vue/dist/index.js'\\); console.log\\(Object.keys\\(icons\\).join\\('\\\\n'\\)\\)\")"
+    ]
+  }
+}
